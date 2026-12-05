@@ -30,110 +30,110 @@ Forked this repo to make your own hosts source? See the fork customization guide
 
 ```
 # SteamHostSync hosts v1
-# Generated: 2026-12-05T06:38:18Z
+# Generated: 2026-12-05T20:00:58Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # github Start
-140.82.114.26			alive.github.com
+140.82.113.26			alive.github.com
 140.82.114.26			live.github.com
-185.199.111.215			github.githubassets.com
-140.82.114.21			central.github.com
-185.199.108.133			desktop.githubusercontent.com
+185.199.110.215			github.githubassets.com
+140.82.113.21			central.github.com
+185.199.109.133			desktop.githubusercontent.com
 # assets-cdn.github.com
-185.199.111.133			camo.githubusercontent.com
-185.199.111.133			github.map.fastly.net
-151.101.193.194			github.global.ssl.fastly.net
-140.82.114.4			gist.github.com
-185.199.110.153			github.io
-140.82.114.4			github.com
+185.199.108.133			camo.githubusercontent.com
+185.199.108.133			github.map.fastly.net
+151.101.129.194			github.global.ssl.fastly.net
+172.139.64.112			gist.github.com
+185.199.111.153			github.io
+172.139.64.112			github.com
 185.199.111.105			github.blog
-140.82.113.5			api.github.com
-185.199.108.133			raw.githubusercontent.com
-185.199.110.133			user-images.githubusercontent.com
-185.199.110.133			favicons.githubusercontent.com
-185.199.110.133			avatars5.githubusercontent.com
-185.199.111.133			avatars4.githubusercontent.com
+20.29.134.17			api.github.com
+185.199.110.133			raw.githubusercontent.com
+185.199.111.133			user-images.githubusercontent.com
+185.199.111.133			favicons.githubusercontent.com
+185.199.108.133			avatars5.githubusercontent.com
+185.199.109.133			avatars4.githubusercontent.com
 185.199.111.133			avatars3.githubusercontent.com
 185.199.108.133			avatars2.githubusercontent.com
-185.199.109.133			avatars1.githubusercontent.com
+185.199.110.133			avatars1.githubusercontent.com
 185.199.110.133			avatars0.githubusercontent.com
-185.199.108.133			avatars.githubusercontent.com
-140.82.112.10			codeload.github.com
-16.15.252.88			github-cloud.s3.amazonaws.com
-16.182.40.202			github-com.s3.amazonaws.com
-16.15.213.216			github-production-release-asset-2e65be.s3.amazonaws.com
-54.231.130.250			github-production-user-asset-6210df.s3.amazonaws.com
-16.15.245.152			github-production-repository-file-5c1aeb.s3.amazonaws.com
-185.199.110.153			githubstatus.com
-140.82.114.18			github.community
-52.224.38.193			github.dev
-185.199.108.133			media.githubusercontent.com
-# github End # Last Update Time : 2026-12-05T06:38:18Z
+185.199.109.133			avatars.githubusercontent.com
+20.29.134.24			codeload.github.com
+16.182.97.178			github-cloud.s3.amazonaws.com
+16.182.97.178			github-com.s3.amazonaws.com
+16.182.37.146			github-production-release-asset-2e65be.s3.amazonaws.com
+54.231.224.226			github-production-user-asset-6210df.s3.amazonaws.com
+52.217.223.26			github-production-repository-file-5c1aeb.s3.amazonaws.com
+185.199.109.153			githubstatus.com
+140.82.112.17			github.community
+20.99.227.183			github.dev
+185.199.109.133			media.githubusercontent.com
+# github End # Last Update Time : 2026-12-05T20:00:58Z
 # SteamHostSync hosts v1
-# Generated: 2026-12-05T06:38:18Z
+# Generated: 2026-12-05T20:00:58Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # steam Start
-23.202.152.218			steamcommunity.com
-23.202.152.218			www.steamcommunity.com
-23.202.154.112			store.steampowered.com
-23.48.203.73			api.steampowered.com
-184.25.45.231			help.steampowered.com
-23.218.218.153			store.akamai.steamstatic.com
-23.199.55.44			steamcdn-a.akamaihd.net
-23.218.218.140			cdn.akamai.steamstatic.com
-23.202.152.218			steam-chat.com
-23.218.218.150			community.akamai.steamstatic.com
-# steam End # Last Update Time : 2026-12-05T06:38:18Z
+23.45.72.224			steamcommunity.com
+23.45.72.224			www.steamcommunity.com
+2.18.201.213			store.steampowered.com
+23.203.134.228			api.steampowered.com
+23.49.139.199			help.steampowered.com
+23.44.175.77			store.akamai.steamstatic.com
+23.219.78.70			steamcdn-a.akamaihd.net
+23.44.175.70			cdn.akamai.steamstatic.com
+23.45.72.224			steam-chat.com
+23.46.228.72			community.akamai.steamstatic.com
+# steam End # Last Update Time : 2026-12-05T20:00:58Z
 # SteamHostSync hosts v1
-# Generated: 2026-12-05T06:38:18Z
+# Generated: 2026-12-05T20:00:58Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # steam_linux Start
 34.126.228.17			repo.steampowered.com
-23.218.218.168			media.steampowered.com
-23.218.216.136			client-update.akamai.steamstatic.com
+23.46.228.75			media.steampowered.com
+184.30.150.38			client-update.akamai.steamstatic.com
 199.232.215.82			client-update.fastly.steamstatic.com
-2.18.67.94			cdn.cloudflare.steamstatic.com
+23.219.78.78			cdn.cloudflare.steamstatic.com
 199.232.211.52			cdn.steamstatic.com
-# steam_linux End # Last Update Time : 2026-12-05T06:38:18Z
+# steam_linux End # Last Update Time : 2026-12-05T20:00:58Z
 # SteamHostSync hosts v1
-# Generated: 2026-12-05T06:38:18Z
+# Generated: 2026-12-05T20:00:58Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # docker Start
 23.185.0.4			docker.com
 104.18.43.187			hub.docker.com
-18.160.10.27			docs.docker.com
-172.64.146.135			login.docker.com
-184.194.21.123			registry.hub.docker.com
-98.87.137.101			docker.io
-32.200.136.203			registry-1.docker.io
-52.6.192.2			index.docker.io
-# docker End # Last Update Time : 2026-12-05T06:38:18Z
+18.65.238.104			docs.docker.com
+104.18.41.121			login.docker.com
+100.62.12.53			registry.hub.docker.com
+52.20.59.138			docker.io
+100.51.157.111			registry-1.docker.io
+31.13.80.37			index.docker.io
+# docker End # Last Update Time : 2026-12-05T20:00:58Z
 # SteamHostSync hosts v1
-# Generated: 2026-12-05T06:38:18Z
+# Generated: 2026-12-05T20:00:58Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # gog Start
 151.101.193.241			auth.gog.com
-151.101.1.241			www.gogalaxy.com
-151.101.193.241			remote-config.gog.com
-151.101.1.241			insights-collector.gog.com
-151.101.193.241			gameplay.gog.com
-151.101.193.241			gamesdb.gog.com
+151.101.129.241			www.gogalaxy.com
+151.101.65.241			remote-config.gog.com
+151.101.129.241			insights-collector.gog.com
+151.101.65.241			gameplay.gog.com
+151.101.65.241			gamesdb.gog.com
 151.101.193.241			external-accounts.gog.com
-151.101.129.241			www.gog.com
-# gog End # Last Update Time : 2026-12-05T06:38:18Z
+151.101.65.241			www.gog.com
+# gog End # Last Update Time : 2026-12-05T20:00:58Z
 # SteamHostSync hosts v1
-# Generated: 2026-12-05T06:38:18Z
+# Generated: 2026-12-05T20:00:58Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # ubisoft Start
-23.197.44.232			static3.cdn.Ubi.com
-23.44.209.220			static2.cdn.Ubi.com
+2.18.101.90			static3.cdn.Ubi.com
+2.18.101.248			static2.cdn.Ubi.com
 # static1.cdn.Ubi.com
-# ubisoft End # Last Update Time : 2026-12-05T06:38:18Z
+# ubisoft End # Last Update Time : 2026-12-05T20:00:58Z
 # Github: https://github.com/Clov614/SteamHostSync
 
 ```
