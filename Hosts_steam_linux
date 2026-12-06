@@ -1,12 +1,12 @@
 # SteamHostSync hosts v1
-# Generated: 2026-12-05T20:00:58Z
+# Generated: 2026-12-06T06:24:48Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # steam_linux Start
 34.126.228.17			repo.steampowered.com
-23.46.228.75			media.steampowered.com
-184.30.150.38			client-update.akamai.steamstatic.com
+23.32.45.194			media.steampowered.com
+184.25.119.33			client-update.akamai.steamstatic.com
 199.232.215.82			client-update.fastly.steamstatic.com
-23.219.78.78			cdn.cloudflare.steamstatic.com
-199.232.211.52			cdn.steamstatic.com
-# steam_linux End # Last Update Time : 2026-12-05T20:00:58Z
+23.52.42.48			cdn.cloudflare.steamstatic.com
+199.232.215.52			cdn.steamstatic.com
+# steam_linux End # Last Update Time : 2026-12-06T06:24:48Z
