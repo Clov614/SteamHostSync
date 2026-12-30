@@ -1,16 +1,16 @@
 # SteamHostSync hosts v1
-# Generated: 2026-12-29T19:43:16Z
+# Generated: 2026-12-30T05:28:11Z
 # Project: https://github.com/Clov614/SteamHostSync
 
 # steam Start
-23.62.132.232			steamcommunity.com
-23.40.24.240			www.steamcommunity.com
-23.62.134.98			store.steampowered.com
-104.98.117.35			api.steampowered.com
-23.5.15.124			help.steampowered.com
-23.44.175.68			store.akamai.steamstatic.com
-23.219.78.81			steamcdn-a.akamaihd.net
-23.44.175.81			cdn.akamai.steamstatic.com
-23.62.132.232			steam-chat.com
-23.44.175.68			community.akamai.steamstatic.com
-# steam End # Last Update Time : 2026-12-29T19:43:16Z
+23.48.8.218			steamcommunity.com
+23.48.8.218			www.steamcommunity.com
+23.48.10.112			store.steampowered.com
+23.48.203.238			api.steampowered.com
+104.86.82.62			help.steampowered.com
+23.218.217.160			store.akamai.steamstatic.com
+23.205.105.166			steamcdn-a.akamaihd.net
+23.218.217.150			cdn.akamai.steamstatic.com
+23.48.8.218			steam-chat.com
+23.218.217.154			community.akamai.steamstatic.com
+# steam End # Last Update Time : 2026-12-30T05:28:11Z
